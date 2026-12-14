@@ -1,4 +1,4 @@
-# python-api-challenge
+# python-api-analysis
 This activity is broken down into two deliverables, WeatherPy and VacationPy.
 
 Part 1: WeatherPy
